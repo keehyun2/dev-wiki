@@ -117,5 +117,6 @@ smbclient -L server          # 공유 목록 보기
 
 ## 관련 페이지
 
+- [[concepts/devops/vip-ha-load-balancing]] — VIP와 이중화·부하분산
 - [[linux-commands]] — Linux 시스템 관리
 - [[docker-commands]] — 컨테이너 기반 대안

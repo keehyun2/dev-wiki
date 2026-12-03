@@ -206,3 +206,4 @@ ResourcePoolsBuilder.newResourcePoolsBuilder()
 
 - [[java-8-stream-map]] — Java 8 Stream API
 - [[java-debugging]] — Java 디버깅
+- [[explorations/browser-cache-clearing]] — 브라우저 캐시 초기화 (클라이언트 측 캐시)

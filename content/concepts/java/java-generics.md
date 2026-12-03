@@ -2,7 +2,7 @@
 title: Java 제네릭
 ---
 
-**제네릭(Generics)**은 컴파일 타임에 타입을 파라미터화해 타입 안전성을 보장하는 기법으로, 컬렉션(`List<T>`)과 [[concepts/java/java-functional-interface|함수형 인터페이스]](`Function<T,R>`)의 기반이 됩니다.
+**제네릭**(Generics)은 컴파일 타임에 타입을 파라미터화해 타입 안전성을 보장하는 기법으로, 컬렉션(`List<T>`)과 [[concepts/java/java-functional-interface|함수형 인터페이스]] (`Function<T,R>`)의 기반이 됩니다.
 
 ## 기본 문법
 
@@ -70,7 +70,7 @@ List<Number> nums = new ArrayList<>();
 copy(ints, nums);
 ```
 
-와일드카드를 쓰지 않고 `List<Number>`에 `List<Integer>`를 대입할 수는 없습니다 — 제네릭은 **불공변(invariant)**이라 `List<Integer>`는 `List<Number>`의 하위 타입이 아니기 때문입니다. 배열은 공변이라 런타임에 `ArrayStoreException`이 날 수 있지만, 리스트는 컴파일 타임에 막힙니다.
+와일드카드를 쓰지 않고 `List<Number>`에 `List<Integer>`를 대입할 수는 없습니다 — 제네릭은 **불공변**(invariant)이라 `List<Integer>`는 `List<Number>`의 하위 타입이 아니기 때문입니다. 배열은 공변이라 런타임에 `ArrayStoreException`이 날 수 있지만, 리스트는 컴파일 타임에 막힙니다.
 
 ## 타입 소거 (Type Erasure)
 

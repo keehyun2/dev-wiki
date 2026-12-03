@@ -1,8 +1,6 @@
 ---
-title: dev-wiki
+title: Dev Wiki
 ---
-
-# 위키 인덱스
 
 ## 개발 (Development)
 
@@ -34,7 +32,7 @@ title: dev-wiki
 
 ## Java
 
-- [[summaries/java-nio-file-operations]] — Java NIO 파일 작업 가이드 (Path, Files API, 읽기/쓰기, 디렉토리 순회)
+- [[summaries/java/java-nio-file-operations]] — Java NIO 파일 작업 가이드 (Path, Files API, 읽기/쓰기, 디렉토리 순회)
 - [[concepts/java/java-8-stream-map]] — Java 8 Stream map 사용법 (변환, flatMap, 일반 패턴)
 - [[concepts/java/java-functional-interface]] — Java 함수형 인터페이스 (람다, method reference, java.util.function, 기본형 특화)
 - [[concepts/java/java-generics]] — Java 제네릭 (타입 한정, PECS 와일드카드, 타입 소거 제약)
@@ -75,7 +73,4 @@ title: dev-wiki
 - [[sources/eclipse-shortcuts]] — 이클립스 단축키 전체 가이드
 - [[sources/vscode-shortcuts]] — VSCode 단축키 전체 가이드
 - [[sources/developers-cheatsheet]] — 개발자 치트시트 (Linux, Git, Docker, CMake, SQL, Java)
-
-## 작업 로그
-
-자세한 작업 내용은 [[log.md]]에서 확인할 수 있습니다.
+- [[sources/java-nio-file-operations]] — Java NIO 파일 작업 가이드 (원본)

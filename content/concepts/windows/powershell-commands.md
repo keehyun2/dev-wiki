@@ -155,4 +155,5 @@ Set-ItemProperty             # 레지스트리 값 설정
 ## 관련 페이지
 
 - [[windows-cmd-commands]] — 기본 CMD 명령어
+- [[concepts/windows/windows-dev-tips]] — Windows 개발 팁 (PowerShell tail, mklink, 배치 파일)
 - [[linux-commands]] — 리눅스 명령어

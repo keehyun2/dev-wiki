@@ -2,7 +2,7 @@
 title: SQL FOR UPDATE 행 잠금
 ---
 
-`SELECT ... FOR UPDATE`는 조회한 행에 **배타 잠금(행 락)**을 거는 SQL 구문입니다. 잠긴 행은 트랜잭션이 끝날 때까지 다른 트랜잭션이 수정하거나 다시 잠글 수 없습니다. "읽고 → 검사하고 → 수정하는" 흐름에서 같은 행을 동시에 다룰 때 생기는 경쟁 조건을 막는 것이 주 용도입니다.
+`SELECT ... FOR UPDATE`는 조회한 행에 **배타 잠금**(행 락)을 거는 SQL 구문입니다. 잠긴 행은 트랜잭션이 끝날 때까지 다른 트랜잭션이 수정하거나 다시 잠글 수 없습니다. "읽고 → 검사하고 → 수정하는" 흐름에서 같은 행을 동시에 다룰 때 생기는 경쟁 조건을 막는 것이 주 용도입니다.
 
 ## 왜 필요한가 — Lost Update
 
@@ -233,4 +233,5 @@ public void decreaseStock(Long productId) {
 ## 관련 페이지
 
 - [[summaries/database/oracle-sql]] — Oracle SQL 필수 문법
+- [[summaries/database/mysql-query-log]] — MySQL 쿼리 로그 설정 및 관리 (실행 쿼리 추적)
 - [[concepts/java/java-exceptions]] — 예외 처리 베스트 프랙티스 (Spring 롤백 규칙)

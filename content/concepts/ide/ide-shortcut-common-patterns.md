@@ -144,6 +144,9 @@ title: IDE 단축키 공통 패턴
 
 ## 관련 페이지
 
+- [[summaries/ide/eclipse-shortcut]] — 이클립스 태그 쌍 선택 단축키
+- [[summaries/ide/vscode-shortcuts]] — VSCode 태그 선택·코드 정렬 단축키
+- [[concepts/ide/eclipse-plugin-development]] — 이클립스 플러그인 개발 기초
 - [[sources/eclipse-shortcuts]] — 이클립스 단축키 전체 가이드
 - [[sources/vscode-shortcuts]] — VSCode 단축키 전체 가이드
 - [[sources/developers-cheatsheet]] — 개발자 치트시트

@@ -181,3 +181,4 @@ FileTime modified = Files.getLastModifiedTime(path);  // 마지막 수정 타임
 
 - [[concepts/java/java-8-stream-map]] — Java 8 Stream API
 - [[summaries/development/java-debugging]] — Java 디버깅
+- [[sources/java-nio-file-operations]] — Java NIO 파일 작업 원본

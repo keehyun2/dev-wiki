@@ -109,4 +109,5 @@ copy *.txt backup_%date:~-10,4%%date:~-5,2%%date:~-2,2%\
 ## 관련 페이지
 
 - [[powershell-commands]] — 더 강력한 PowerShell 대안
+- [[concepts/windows/windows-dev-tips]] — Windows 개발 팁 (mklink 심볼릭 링크, 배치 파일)
 - [[linux-commands]] — 리눅스 명령어 비교

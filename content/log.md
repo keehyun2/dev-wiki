@@ -259,3 +259,10 @@
 - **내용**: SELECT ... FOR UPDATE 정리 — Lost Update 경쟁 조건 예시, 기본 사용법, 핵심 동작(트랜잭션 종료까지 잠금 유지, 일반 SELECT는 비차단, 최신 커밋 값 읽기), 대기 옵션(NOWAIT/WAIT n/SKIP LOCKED), 조인과 OF 절, DBMS별 차이표(Oracle/MySQL 8.0/PostgreSQL 문법·오류 코드), DBMS별 주의점(Oracle Full Table Scan 전체 잠금·커서 루프 내 COMMIT 시 ORA-01002, InnoDB 인덱스·갭 락·대기 초과 시 문장만 롤백, PostgreSQL lock_timeout), 데드락 예방, FOR UPDATE 없이 해결하는 방법(조건부 UPDATE·낙관적 잠금), Spring @Transactional 사용 시 주의점
 - **검증**: Oracle 19c SQL Language Reference, MySQL 8.0/8.4 Reference Manual, PostgreSQL 문서, MariaDB 10.6.0 릴리스 노트와 대조 — MySQL에는 WAIT n이 없다는 점 확인
 - **업데이트**: index.md 데이터베이스 섹션에 항목 추가, oracle-sql.md 관련 페이지에 링크 추가
+
+## [2026-12-03 12:23:51] lint | 사이트 전반 점검 및 설정·콘텐츠 일괄 개선
+
+- **설정/브랜딩**: `quartz.config.ts`의 `baseUrl`(`keehyun2.github.io`), `pageTitleSuffix`(` | Dev Wiki`), 한글 폰트(`IBM Plex Sans KR`), `analytics: null`, 미사용 `TagPage` 정리, 커스텀 `icon.png`·`og-image.png` 생성
+- **레이아웃/UX**: Footer 링크 교체, Explorer 최상위/하위 폴더 정렬 및 한글 표시명 매핑, `custom.scss` 한국어 어절 줄바꿈(`keep-all`) 및 탐색기 말줄임 추가, 홈 화면 최근 업데이트(`RecentNotes`) 추가, `ko-KR.ts` 미번역 문구 정리, 검색 스니펫 하이라이트(`includes` + 정규식 이스케이프) 개선
+- **콘텐츠 정합성**: 깨진 내부 링크 4건 수정(`index.md`, `java-generics.md`, `sources/java-nio-file-operations.md`), 12개 문서의 한국어 볼드(`**`) 미파싱 수정, `summaries/java-nio-file-operations.md` → `summaries/java/` 이동 및 빈 `summaries/frontend/` 제거, H1 중복 제거(`index.md` 및 알고리즘 3개 문서), 고립 페이지 상호 `[[wikilinks]]` 보강
+- **개발환경/CI**: `tsconfig.json`·`.prettierrc`·`.prettierignore` 복구, `deploy-pages.yml` npm 캐싱 추가, 미사용 `netlify.toml` 제거 및 문서 현행화

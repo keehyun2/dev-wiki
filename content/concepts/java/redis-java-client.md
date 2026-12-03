@@ -58,3 +58,4 @@ RedissonClient redisson = Redisson.create(config);
 
 - [[java-ehcache]] — Java 캐싱 솔루션 Ehcache
 - [[java-json-parsing]] — Java JSON 파싱
+- [[concepts/security/totp-google-otp]] — Google OTP (TOTP) 인증 원리

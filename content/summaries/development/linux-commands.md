@@ -113,3 +113,4 @@ cat /etc/os-release     # OS 상세 정보
 - [[sources/developers-cheatsheet.md]] - 전체 개발자 치트시트
 - [[summaries/development/git-commands.md]] - Git 명령어
 - [[summaries/development/docker-commands.md]] - Docker 명령어
+- [[summaries/development/cmake-guide.md]] - CMake 빌드 가이드

@@ -71,3 +71,8 @@ Chrome·Edge 공통 (Windows):
 - Chrome DevTools — [Network 기능 참고자료 (Disable cache)](https://developer.chrome.com/docs/devtools/network/reference)
 - Microsoft Learn — [Microsoft Edge DevTools Network 기능](https://learn.microsoft.com/microsoft-edge/devtools-guide-chromium/network/reference)
 - Google 고객센터 — [캐시 및 쿠키 삭제](https://support.google.com/accounts/answer/32050)
+
+## 관련 페이지
+
+- [[concepts/java/java-ehcache]] — Java Ehcache 가이드 (애플리케이션 측 캐시)
+- [[concepts/devops/vip-ha-load-balancing]] — VIP와 이중화·부하분산 (배포·웹 인프라)

@@ -164,5 +164,5 @@ FileTime modified = Files.getLastModifiedTime(path);  // Last modified timestamp
 
 ## References
 
-- [[concepts/java-io]] — Java I/O operations overview
-- [[concepts/java-streams]] — Java Stream API usage
+- [[summaries/java/java-nio-file-operations]] — Java NIO 파일 작업 요약
+- [[concepts/java/java-8-stream-map]] — Java Stream API usage

@@ -172,6 +172,6 @@ public class NotFoundException extends RuntimeException {
 ## 관련 문서
 
 - [[concepts/java/java-json-parsing]] — JSON 파싱 (gson + commons-io, RestTemplate)
-- [[summaries/java-nio-file-operations]] — Java NIO 파일 작업 (IOException 계열 발생 지점)
+- [[summaries/java/java-nio-file-operations]] — Java NIO 파일 작업 (IOException 계열 발생 지점)
 - [[summaries/development/java-debugging]] — Java 디버깅 (jstack, JVM 옵션)
 - [[concepts/java/java-8-stream-map]] — Stream map/flatMap (NoSuchElementException 발생 케이스)

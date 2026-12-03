@@ -2,7 +2,7 @@
 title: 힙과 우선순위 큐
 ---
 
-# Heap(히프)
+## Heap(히프)
 
 **Heap** 은 root 가 최대값인 max-heap, 최소값인 min-heap이 있는데 다른 언급이 없으면 max-heap 을 의미합니다.  heap은 아래에서 위로 순서를 가지고 있는 이진 트리이므로 모든 leaf-root path 를 따라 가는 순회는 오름차순으로 key 를 방문합니다. 이것은 어떠한 key도 부모보다 크지 않다고 말하는 것과 같습니다. 
 
@@ -43,7 +43,7 @@ void buildHeap(int[] arr, int nodeIndex, int heapSize) {
 }
 ```
 
-# Priority queue(우선순위 큐)
+## Priority queue(우선순위 큐)
 
 큐는 **first-in, first-out**(선입선출) 자료구조(FIFO)입니다. 우선순위 큐는 **best-in, first-out**(최적입선출) 인 자료구조(BIFO)입니다. 더 작은 작업에 더 높은 우선순위를 부여합니다. 공유 프린터가 보통 이런식으로 관리됩니다. java collection framework 에서는 **java.util.PriorityQueue** 클래스를 제공하고, 구현하는 방법이 여러 가지입니다. 
 
@@ -155,7 +155,7 @@ comparator.compare(s1, s2) == 0 // s1 == s2
 comparator.compare(s1, s2) > 0 // s1 > s2
 ```
 
-PriorityQueue 클래스의 add() 메소드는 힙의 leaf에서 root로 올라가며 **교환(swap)**을 반복하는 방식(sift-up)으로 위치를 찾습니다. 트리에 대한 모든 삽입 알고리즘과 같이, 이것도 처음에는 새로운 leaf node 로 원소를 삽입합니다. 그런 다음 힙 조건을 만족할 때까지 이 노드와 그 선조들을 교환합니다.
+PriorityQueue 클래스의 add() 메소드는 힙의 leaf에서 root로 올라가며 **교환**(swap)을 반복하는 방식(sift-up)으로 위치를 찾습니다. 트리에 대한 모든 삽입 알고리즘과 같이, 이것도 처음에는 새로운 leaf node 로 원소를 삽입합니다. 그런 다음 힙 조건을 만족할 때까지 이 노드와 그 선조들을 교환합니다.
 
 
 

@@ -38,4 +38,6 @@ HTML/XML 에디터에서 여는 태그와 닫는 태그를 동시에 선택하�
 
 ## 관련 페이지
 
+- [[concepts/ide/ide-shortcut-common-patterns]] — IDE 단축키 공통 패턴
+- [[concepts/ide/eclipse-plugin-development]] — 이클립스 플러그인 개발 기초
 - [[sources/eclipse-shortcuts.md]] - 전체 단축키 목록
