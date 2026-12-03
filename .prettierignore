@@ -1,0 +1,12 @@
+public/
+.quartz-cache/
+node_modules/
+mdbook/
+content/
+package-lock.json
+quartz/util/emojimap.json
+.agents/
+.claude/
+AGENTS.md
+CLAUDE.md
+README.md

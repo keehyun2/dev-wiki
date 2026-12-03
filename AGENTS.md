@@ -35,7 +35,7 @@ npm run test             # Run tests (tsx --test)
 
 The deployment workflow uses:
 
-- GitHub Actions (`.github/workflows/deploy.yml`)
+- GitHub Actions (`.github/workflows/deploy-pages.yml`)
 - Builds with `npm ci` → `npm run build`
 - Publishes `public/` to external repository `keehyun2.github.io`
 

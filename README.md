@@ -2,7 +2,7 @@
 
 ### 전제 조건
 
-- Node.js 20+
+- Node.js 22+
 - npm
 
 ### 설치
@@ -30,7 +30,7 @@ http://localhost:8080에서 접속할 수 있습니다.
 ## 프로젝트 구조
 
 ```
-my-ai-wiki/
+dev-wiki/
 ├── content/           # 위키 컨텐츠 (마크다운)
 │   ├── concepts/      # 개념 페이지 (여러 문서를 종합)
 │   ├── explorations/  # 탐색 페이지 (분석, 비교 결과)
