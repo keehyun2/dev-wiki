@@ -9,22 +9,20 @@ import * as Plugin from "./quartz/plugins"
 const config: QuartzConfig = {
   configuration: {
     pageTitle: "Dev Wiki",
-    pageTitleSuffix: "",
+    pageTitleSuffix: " | Dev Wiki",
     enableSPA: true,
     enablePopovers: true,
-    analytics: {
-      provider: "plausible",
-    },
+    analytics: null,
     locale: "ko-KR",
-    baseUrl: "quartz.jzhao.xyz",
+    baseUrl: "keehyun2.github.io",
     ignorePatterns: ["private", "templates", ".obsidian", "log.md", "AGENTS.md", "test-sync.md"],
     defaultDateType: "modified",
     theme: {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
-        header: "Schibsted Grotesk",
-        body: "Source Sans Pro",
+        header: { name: "IBM Plex Sans KR", weights: [600, 700], includeItalic: false },
+        body: { name: "IBM Plex Sans KR", weights: [400, 500], includeItalic: false },
         code: "IBM Plex Mono",
       },
       colors: {
@@ -79,7 +77,6 @@ const config: QuartzConfig = {
       Plugin.ComponentResources(),
       Plugin.ContentPage(),
       Plugin.FolderPage(),
-      Plugin.TagPage(),
       Plugin.ContentIndex({
         enableSiteMap: true,
         enableRSS: true,
@@ -89,7 +86,7 @@ const config: QuartzConfig = {
       Plugin.Favicon(),
       Plugin.NotFoundPage(),
       // Comment out CustomOgImages to speed up build time
-      Plugin.CustomOgImages(),
+      Plugin.CustomOgImages({ excludeRoot: true }),
     ],
   },
 }

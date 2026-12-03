@@ -1,3 +1,83 @@
 @use "./base.scss";
 
-// put your custom CSS here!
+// 한국어 가독성: 어절 단위 줄바꿈
+article {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+
+  code,
+  pre {
+    word-break: normal;
+  }
+}
+
+// 좌측 탐색기 항목 한 줄 말줄임(ellipsis)으로 2줄 래핑 방지
+.explorer-content {
+  ul li > a {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .folder-container > div {
+    min-width: 0;
+    overflow: hidden;
+
+    > a,
+    > button {
+      max-width: 100%;
+    }
+
+    > a,
+    > button > span {
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+}
+
+// 홈 화면 최근 업데이트 섹션 컴팩트 스타일
+body[data-slug="index"] .recent-notes {
+  margin: 1rem 0 1.5rem 0;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  background-color: var(--highlight);
+
+  > h3 {
+    margin: 0 0 0.6rem 0;
+    font-size: 0.95rem;
+    color: var(--secondary);
+  }
+
+  > ul.recent-ul {
+    margin: 0;
+
+    > li {
+      margin: 0.35rem 0;
+
+      .section {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .section > .desc > h3 {
+        margin: 0;
+        font-size: 0.95rem;
+        font-weight: 500;
+      }
+
+      .section > .meta {
+        margin: 0;
+        font-size: 0.85rem;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+    }
+  }
+}
