@@ -266,3 +266,10 @@
 - **레이아웃/UX**: Footer 링크 교체, Explorer 최상위/하위 폴더 정렬 및 한글 표시명 매핑, `custom.scss` 한국어 어절 줄바꿈(`keep-all`) 및 탐색기 말줄임 추가, 홈 화면 최근 업데이트(`RecentNotes`) 추가, `ko-KR.ts` 미번역 문구 정리, 검색 스니펫 하이라이트(`includes` + 정규식 이스케이프) 개선
 - **콘텐츠 정합성**: 깨진 내부 링크 4건 수정(`index.md`, `java-generics.md`, `sources/java-nio-file-operations.md`), 12개 문서의 한국어 볼드(`**`) 미파싱 수정, `summaries/java-nio-file-operations.md` → `summaries/java/` 이동 및 빈 `summaries/frontend/` 제거, H1 중복 제거(`index.md` 및 알고리즘 3개 문서), 고립 페이지 상호 `[[wikilinks]]` 보강
 - **개발환경/CI**: `tsconfig.json`·`.prettierrc`·`.prettierignore` 복구, `deploy-pages.yml` npm 캐싱 추가, 미사용 `netlify.toml` 제거 및 문서 현행화
+
+## [2026-12-07 15:33:04] delete | 알고리즘·자료구조 컨셉 페이지 전체 삭제
+
+- **삭제 파일**: content/concepts/algorithm/ 디렉토리 9개 (sorting-algorithms, binary-tree, binary-search-tree, heap-priority-queue, linked-list-stack-queue, bitmask, gcd-lcm-euclidean, algorithm-coding-mistakes, coding-test-language-basics)
+- **사유**: 작성한지 오래된 내용으로 유지 필요성 없음 (사용자 요청)
+- **정리**: index.md 알고리즘·자료구조 섹션 제거, quartz.layout.ts의 algorithm 폴더 순서·표시명·페이지 displayName 매핑 제거
+- **영향 확인**: algorithms 간 상호 wikilink만 존재하고 외부 페이지 참조 없음을 확인 후 삭제. sources/summaries/explorations에는 관련 파일 없음

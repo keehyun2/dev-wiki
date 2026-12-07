@@ -34,7 +34,6 @@ const explorer = Component.Explorer({
       "devops",
       "windows",
       "security",
-      "algorithm",
     ]
     if (a.isFolder && b.isFolder) {
       const ai = folderOrder.indexOf(a.slugSegment)
@@ -69,7 +68,6 @@ const explorer = Component.Explorer({
         devops: "DevOps",
         windows: "Windows",
         security: "Security",
-        algorithm: "Algorithm",
       }
       const mapped = folderNames[node.slugSegment]
       if (mapped) {
@@ -78,8 +76,6 @@ const explorer = Component.Explorer({
       return
     }
     const displayNames: Record<string, string> = {
-      "concepts/algorithm/coding-test-language-basics": "코딩테스트 기본 문법",
-      "concepts/algorithm/gcd-lcm-euclidean": "최대공약수·최소공배수",
       "concepts/ide/eclipse-plugin-development": "이클립스 플러그인 개발",
       "concepts/security/totp-google-otp": "Google OTP 인증",
       "sources/eclipse-shortcuts": "이클립스 단축키",
