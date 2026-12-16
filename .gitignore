@@ -25,3 +25,7 @@ mdbook/book/
 
 # Local Netlify folder
 .netlify
+
+# Local video generation workspace
+videos/
+
